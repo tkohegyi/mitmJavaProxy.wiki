@@ -9,3 +9,5 @@ First pls read the [Readme](https://github.com/tkohegyi/mitmJavaProxy/blob/maste
 - [How to manipulate responses](https://github.com/tkohegyi/mitmJavaProxy/wiki/5.-How-to-manipulate-responses)
 - [Intro to a complex usage scenario](https://github.com/tkohegyi/mitmJavaProxy/wiki/6.-Intro-to-a-complex-usage-scenario)
 
+To build and use your own version. pls read information [here](https://github.com/tkohegyi/mitmJavaProxy/wiki/How-to-Build-and-Use-your-own-version).
+

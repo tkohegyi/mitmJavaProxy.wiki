@@ -36,10 +36,12 @@ Identifying the local library
 ==
 The version of the proxy is determined by properties defined in `build.gradle` file, plus a possible `buildNumber` parameter that can be spacified during the build in this way:
 ```
-./gradlew clean build -pbuildNumber=myPersonalUniqueBuildNumber
+./gradlew clean build -PbuildNumber=myPersonalUniqueBuildNumber
 ```
-Without specifying the `buildNumber`, its default value will be used, which is `SNAPSHOT`, resulting in a similar library name: `mitm-java-proxy-2.5.26.SNAPSHOT.jar` 
+Without specifying the `buildNumber`, its default value will be used, which is `SNAPSHOT`, resulting in a similar library name like: `mitm-java-proxy-2.5.26.SNAPSHOT.jar` 
 
+Using local mitmJavaProxy library
+===
 You may use your local version of the library by using this approach in your project, from where mitmJavaProxy is planned to be used:
 ```
 repositories {
@@ -51,7 +53,7 @@ dependencies {
 }
 
 ```
-
+Have fun!
 
 
 

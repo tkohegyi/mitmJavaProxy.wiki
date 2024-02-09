@@ -6,7 +6,7 @@ Pre-requisite
 ==
 You must have the following tools/programs installed properly:
 - git 
-- jdk 11 OR jdk 15 OR jdk 17  (mote that the latest release now uses jdk 15)
+- jdk 11 and above  (note that the latest release now uses jdk 21)
 
 Build
 ==
